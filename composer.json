@@ -1,0 +1,24 @@
+{
+  "name": "hadi/flarum-composer-preview",
+  "description": "Adds a toggleable markdown preview button to the Flarum post composer.",
+  "type": "flarum-extension",
+  "require": {
+    "flarum/core": "^1.8"
+  },
+  "autoload": {
+    "psr-4": {
+      "Hadi\\FlarumComposerPreview\\": "src/"
+    }
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "Composer Markdown Preview",
+      "category": "feature",
+      "icon": {
+        "name": "fas fa-eye",
+        "backgroundColor": "#4f46e5",
+        "color": "#ffffff"
+      }
+    }
+  }
+}

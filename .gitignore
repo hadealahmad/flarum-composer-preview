@@ -1,0 +1,7 @@
+/vendor/
+/js/node_modules/
+.DS_Store
+.idea/
+.vscode/
+*.log
+composer.lock

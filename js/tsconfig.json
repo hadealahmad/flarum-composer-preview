@@ -1,0 +1,4 @@
+{
+  "extends": "flarum-webpack-config/tsconfig.json",
+  "include": ["src/**/*"]
+}
